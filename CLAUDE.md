@@ -133,6 +133,10 @@ MOCHI_API_KEY="your_key" python3 tools/mochi_sync.py --dry-run
 
 ## System Architecture
 
+### Microsoft 365 connector (meetings)
+
+When the **Microsoft 365 connector** is enabled for your Claude/Claude Code account (Team/Enterprise), you can pull meetings from Teams Calendar and Outlook into this repo. **You give access** by connecting in [Claude Settings → Connectors](https://claude.ai/settings/connectors) (admin must add the connector for the team first). When pulling meetings from M365, **always write** them to `datasets/meetings/` in the standard meeting schema (frontmatter + `## ⬇️ AI Summary`, `## ⬇️ Action Items`, `## ⬇️ Full Transcript`, `## ⬇️ Links`). See `datasets/meetings/MICROSOFT-365-CONNECTOR.md` for enablement steps and example prompts.
+
 ### Directory Structure
 - **`datasets/product/`**: Roadmaps, backlog, epics, snapshots
 - **`datasets/marketing/`**: Content pipeline with presets, templates, multi-stage outputs  

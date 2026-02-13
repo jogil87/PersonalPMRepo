@@ -37,6 +37,10 @@ When creating PRDs or other documents:
 | `datasets/research/` | Strategic research by topic |
 | `datasets/strategy/` | Strategy sessions and formal memos |
 
+### Microsoft 365 (Cursor MCP)
+
+When the **ms365** MCP server is configured (`.cursor/mcp.json`), you can use it to list calendar events, Teams meetings, and Outlook mail. When pulling meetings from M365 into this workspace, **write** them to `datasets/meetings/` in the standard meeting schema (frontmatter + AI Summary, Action Items, Full Transcript, Links). See `datasets/meetings/MICROSOFT-365-CONNECTOR.md` for paths and format.
+
 ### Meeting File Schema
 
 Every meeting markdown begins with YAML frontmatter:
