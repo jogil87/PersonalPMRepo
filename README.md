@@ -207,3 +207,5 @@ Intentionally excluded:
 ## Origin
 
 This system was translated from an original Claude/Superpowers LLM framework to use Cursor's native configuration format. The workflows, quality standards, and agent behaviors were preserved during the translation.
+# PersonalPMRepo
+# PersonalPMRepo
